@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4e41af98fad11854da26758c6f08106f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - firePoint: {instanceID: 0}
+  - fireProjectile: {instanceID: 0}
+  - waterProjectile: {instanceID: 0}
+  - grassProjectile: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Player_Melee
+  serializedVersion: 7
+  m_Legacy: 0
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves: []
+  m_ScaleCurves: []
+  m_FloatCurves: []
+  m_PPtrCurves:
+  - serializedVersion: 2
+    curve:
+    - time: 0
+      value: {fileID: 6373876505964308066, guid: b4df657e58a91b64d81f5961d915f7dc, type: 3}
+    - time: 0.016666668
+      value: {fileID: 8532110259193920295, guid: 549c8cb7b2fd70b4cb3517b6e87c4956, type: 3}
+    - time: 0.033333335
+      value: {fileID: -4385052849029585971, guid: 1cf2c3cd95ace0346acbfbff16299c2d, type: 3}
+    - time: 0.05
+      value: {fileID: 3480438216514207702, guid: 6d26a1703375dfd4a9e15c1fe25687d4, type: 3}
+    - time: 0.06666667
+      value: {fileID: -8367865790466375064, guid: 727e7646e9458354eb9079213579b20b, type: 3}
+    - time: 0.083333336
+      value: {fileID: -6171494745609891163, guid: 16b1213716353a545a4ff28c0f348541, type: 3}
+    - time: 0.1
+      value: {fileID: 5789900917728383894, guid: b7808d78072492e4f93379a771ee01a2, type: 3}
+    - time: 0.11666667
+      value: {fileID: 8684187963592291906, guid: 9fd5788ccdd50d644b5c2ffe33e53315, type: 3}
+    - time: 0.13333334
+      value: {fileID: 3015823734798229385, guid: b1e29e61e3db0af41ad2a264adf23f71, type: 3}
+    - time: 0.15
+      value: {fileID: 8099131454761508370, guid: 4fa3ff51265f0f4419316504ed345de8, type: 3}
+    - time: 0.16666667
+      value: {fileID: 1749054887145072222, guid: dbdd7a9f1061487439e35a4d66222eb1, type: 3}
+    - time: 0.18333334
+      value: {fileID: 5540774168170628222, guid: 54ca34a73d97e8b4e97330e0bc77878f, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+    flags: 2
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+    pptrCurveMapping:
+    - {fileID: 6373876505964308066, guid: b4df657e58a91b64d81f5961d915f7dc, type: 3}
+    - {fileID: 8532110259193920295, guid: 549c8cb7b2fd70b4cb3517b6e87c4956, type: 3}
+    - {fileID: -4385052849029585971, guid: 1cf2c3cd95ace0346acbfbff16299c2d, type: 3}
+    - {fileID: 3480438216514207702, guid: 6d26a1703375dfd4a9e15c1fe25687d4, type: 3}
+    - {fileID: -8367865790466375064, guid: 727e7646e9458354eb9079213579b20b, type: 3}
+    - {fileID: -6171494745609891163, guid: 16b1213716353a545a4ff28c0f348541, type: 3}
+    - {fileID: 5789900917728383894, guid: b7808d78072492e4f93379a771ee01a2, type: 3}
+    - {fileID: 8684187963592291906, guid: 9fd5788ccdd50d644b5c2ffe33e53315, type: 3}
+    - {fileID: 3015823734798229385, guid: b1e29e61e3db0af41ad2a264adf23f71, type: 3}
+    - {fileID: 8099131454761508370, guid: 4fa3ff51265f0f4419316504ed345de8, type: 3}
+    - {fileID: 1749054887145072222, guid: dbdd7a9f1061487439e35a4d66222eb1, type: 3}
+    - {fileID: 5540774168170628222, guid: 54ca34a73d97e8b4e97330e0bc77878f, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 0.2
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_Events: []
