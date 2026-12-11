@@ -1,4 +1,5 @@
 # ELEMENT CLASH
+<img width="836" height="472" alt="game" src="https://github.com/user-attachments/assets/1a271aff-60c3-487b-ac29-21a9631311d5" />
 
 ## ゲーム概要 | Game Overview
 
